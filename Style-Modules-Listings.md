@@ -10,15 +10,13 @@ You can get an impression of the modules styling from it's screen shot and descr
 
 <img style="float: left;margin-right: 20px;width: 40%;height: auto;" src="https://github.com/buddypress/style-modules/blob/master/members-list-module/members-as-grid-view.jpg?raw=true" alt="members lists displayed as boxes arranged in a grid" />
 
-<div class="description" style="overflow: hidden">
 
-*Description:*
+**Description:**  
 members list module styles your sites members list as panels. each entry is in a box style and arranged in a grid pattern.
-</div>
 
-*Installation instructions:*
+**Installation instructions:**  
 
-*Download:*
+**Download:**  
 <a href="https://github.com/buddypress/style-modules/blob/master/members-list-module/members-list-module.zip?raw=true"> Members List Module</a>
 
 <hr />
